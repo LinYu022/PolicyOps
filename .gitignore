@@ -1,0 +1,13 @@
+/tests/
+/docs/
+/eval/
+/PROGRESS.md
+.venv/
+.uv-cache/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+*.sqlite*
+.env
+.env.*
+identities.json
